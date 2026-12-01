@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+
+  <body>
+    <script>
+      // Условные операторы
+
+      // console.log(2 > 1);// true
+      // console.log(3 > 5);// false
+      // console.log(2 == 2); // true
+      // console.log(2 == 1);// false
+
+      // let result = 2 > 1;
+      // console.log(result);
+
+      //Сравнение строк
+      // console.log("А" > "Б");// FASLE
+      // console.log("я" > "к");// true
+      // console.log("Сон" > "Сок");//
+
+      // console.log("абв" > "абг");// false
+
+      // console.log("К" == "к");// false
+      // console.log("К" == "К");// true
+
+      // Сравнение разных типов
+
+      // console.log("2" > 1);// true
+      // console.log("2" > "1");// true
+
+      // console.log("01" > 1);// false
+      // console.log("01" == 1);// true
+
+      // console.log(true == 1); // true
+      // console.log(false == 0);// true
+
+      // console.log("0" == true);// false
+      // console.log(Boolean("0"));// true
+      // console.log(Boolean(0));// false
+
+      // let a = Boolean(0)//  false
+      // let b = Boolean("0")// true
+      // console.log(a == b);
+
+      // console.log(1 == "1");// true
+
+      // console.log(1 == "01");// true
+
+      // console.log("a" == true);// false
+
+      // не строгое сравнение (==)
+      // console.log(1 == 1);// true
+      // console.log(1 == "1");// true
+      // console.log(1 == "2");// false
+      // console.log(false == "0");// true
+      // console.log("a" == "a");// true
+      // console.log("a" == "ab");// false
+
+      // // строгое сравнение
+      // console.log(1 === 1);// true
+      // console.log(1 === "1");// false
+      // console.log("abc" === true);// false
+      // console.log(1 === true);// false
+
+      //  Логические операторы
+      //  ||  , | (ИЛИ)
+
+      // console.log(true || true);// true
+      // console.log(1 || true);// 1
+      // console.log(0 || 1 || true);// 1
+      // console.log(0 || false || NaN || 1 || "");// 1
+      // console.log(false || false);
+      // console.log(null || 1 || "2");// 1
+      // console.log(undefined || null || NaN || 0);// 0
+
+      // // && , & (И)
+
+      // console.log(1 && true);// true
+      // console.log(1 && true && "A" && null && 2);// null
+      // console.log("abc" && 1 && true && 123);// 123
+
+      // // ! (НЕ)
+      // console.log(!true);// false
+      // console.log(!0);// true
+
+      // console.log(!null);// true
+
+      // // !! (НЕ НЕ)
+
+      // console.log(!!true); // true
+      // console.log(!!false); // false
+
+      // let year = prompt('В каком году была опубликована спецификация ECMAScript-2015?', '');
+
+      /* инструкция prompt выведет всплывающее окно с вопросом 'В каком году была опубликована спецификация ECMAScript-2015?' и возможностью ввести ответ при открытии страницы */
+
+      // if (year == 2015){
+      //      alert('Вы правы!');
+      // }
+
+      // инструкция alert выведет всплывающее окно с текстом ‘Вы правы!’
+
+      let abc = 8;
+
+      if (abc == 5) {
+        alert("Ты прав");
+      } else if (abc == 8) {
+        alert("Ты прав");
+      } else {
+        alert("Не прав");
+      }
+
+      let age = prompt("Скольков вам лет?");
+      if (age < 5) {
+        alert("Здравствуй малыш");
+      } else if (age < 18) {
+        alert("Привет");
+      } else if (age < 100) {
+        alert("Здравствуйте !");
+      } else {
+        alert("Какой необычный возраст!");
+      }
+
+      let age2 = prompt("Скольков вам лет?");
+      let message =
+        age2 < 5
+          ? "Здравствуй малыш"
+          : age < 18
+            ? "Привет"
+            : age < 100
+              ? "Здравствуйте !"
+              : "Какой необычный возраст!";
+
+
+
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <button onclick="abc()">клик</button>
+    <script>
+      // let name = "Alex";
+      // function abc() {
+      //   return `Hello World ${name} `;
+      // }
+      // console.log(abc());
+
+      // // аргументы и параметры функции
+
+      // function user(name, age) {
+
+      // }
+      // user("Alex", 25);
+
+      //     function abc(sign, a, b) {
+      //       if (sign == "+") {
+      //         return a + b;
+      //       } else if (sign == "-") {
+      //         return a - b;
+      //       } else if (sign == "*") {
+      //         return a * b;
+      //       } else if (sign == "/") {
+      //         if (a == 0 || b == 0) {
+      //           return "Делить на 0 нельзя";
+      //         } else {
+      //           return a / b;
+      //         }
+      //       }
+      //     }
+
+      //     console.log(abc(2, 3));
+
+      //     function user(name, lastName, age) {
+      //       return name + " " + lastName + " " + age;
+      //     }
+
+      //     ("Марка: BMW");
+      //     ("Модель: M5");
+
+      //     function car(marka, model, year, color) {
+      //       return `
+      //       Марка: ${marka}
+      //       Модель: ${model}
+      //       Год: ${year}
+      //       Цвет: ${color}`;
+      //     }
+      //     console.log(car("BMW" , "M5" , "2005" , "BLACK"));
+
+      //  let str = "Патя"
+
+      // function hello(){
+      //   return `Hello World `
+      // }
+
+      // let hello2 =  function(){
+      //   return `Hello World `
+      // }
+      // console.log(hello2);
+
+      // Объявленная функция function Declaration
+      // car()
+      // function car(){
+      //   alert(12345)
+      //     return 1
+      // }
+
+      // функция выражения function Expression
+      // car2() тут будет ошибка при вызове так как вызван до того как объявили
+      // let car2 = function (){
+      //     alert(111111111111111111111111111111)
+      // }
+
+      // Самовызывающая функция IIFE
+
+      // (function(){
+      //   alert("hello Maga")
+      // }())
+
+      //   // стрелочная функция
+      //   let infoName = ()=>{
+      //       alert("Hello Alex")
+      //   }
+      //   infoName()
+
+      //   let abc = (a , b) =>  a + b
+
+      //  console.log(abc(2 , 4));
+
+      //   function userName(){
+      //     return "Магаев Мага"
+      //   }
+
+      //   function aaa(){
+      //     return 2 + 3;
+      //   }
+
+      //   function bbb(a , b){
+      //     return a + b;
+      //   }
+
+      //   let bbb2 = function(){
+      //     return "Maga"
+      //   }
+
+      // function numbers(n){
+      //   for(let i = n ; i >= 0 ; i--){
+      //     console.log(i);
+
+      //   }
+      // }
+
+      function numbers3() {
+        for (let i = 0; i < 15; i++) {
+          console.log(i);
+          for (let j = 0; j < 5; j++) {
+            console.log(j, "Внутренний цикл");
+          }
+        }
+      }
+
+      numbers3();
+
+      function numbers4() {
+        let i = 0;
+        while (i < 10) {
+          console.log(i);
+          i++;
+        }
+      }
+    </script>
+  </body>
+</html>

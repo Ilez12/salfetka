@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <img width="40px" src="./logo.png" alt="" />
+      </div>
+      <div class="navigation">
+        <a href="">Главная</a>
+        <a href="">О нас</a>
+        <a href="">Контакты</a>
+      </div>
+      <div class="avtorization">
+        <button>Авторизация</button>
+      </div>
+    </header>
+    <script>
+      //       let users = ["Иван", "Алекс", "Муса", "Чанган"];
+      // //                   0         1        2         3
+      //       for (let i = 0; i < users.length; i++) {
+      //         console.log(users[i]);
+      //       }
+
+      //       // перебор массива с конца
+      //       for (let i = users.length - 1; i >= 0; i--) {
+      //         console.log(users[i]);
+      //       }
+
+      //       let students = [
+      //         {
+      //             name: "Maga",
+      //             lastName: "Ivanov",
+      //             group: "2д1"
+      //         },
+      //          {
+      //             name: "Alex",
+      //             lastName: "Андреев",
+      //             group: "2Р1"
+      //         },
+      //          {
+      //             name: "Дизайнер",
+      //             lastName: "Ivanov",
+      //             group: "2Р2"
+      //         },
+      //       ]
+
+      //       for(let i  = 0 ; i < students.length; i++){
+      //         console.log(students[i].group);
+
+      //       }
+
+      //  цикл for...of для массива
+
+      let cars = ["BMW", "MERCEDES", "AUDI"];
+      for (const element of cars) {
+        console.log("Авто: " + element);
+      }
+
+      /// for...in   цикл для объектов
+
+      // let car = {
+      //     marka: "BMW",
+      //     model: "M5",
+      //     year: 2015,
+      //     "color": "black"
+      // }
+
+      // for(const key in car){
+      //     console.log(car[key]);
+
+      // }
+
+      // методы объектов
+      let student2 = {
+        name: "Maga",
+        lastName: "magaev",
+        group: "2p2",
+      };
+
+      // Object.keys() - перебирает ключи объекта
+      console.log(Object.keys(student2)); // ['name', 'lastName', 'group']
+      // Object.values() - перебирает все значения объекта
+      console.log(Object.values(student2)); // ['Maga', 'magaev', '2p2']
+      // Object.entries() - перебирает ключи и значения
+      console.log(Object.entries(student2));
+
+      let cars2 = [
+        {
+          marka: "BMW",
+          model: "M5",
+        },
+        {
+          marka: "lada",
+          model: "M5",
+        },
+        {
+          marka: "audi",
+          model: "M5",
+        },
+        {
+          marka: "mercedes",
+          model: "M5",
+        },
+      ];
+
+      for (let i = 0; i < cars2.length; i++) {
+        console.log(Object.values(cars2[i]));
+      }
+
+      for (const elem of cars2) {
+        console.log(Object.values(elem));
+      }
+    </script>
+  </body>
+</html>

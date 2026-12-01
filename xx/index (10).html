@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      
+
+        // --------Задача №1--------
+        function checkElem(num){
+            if( num < 10 )
+            { console.log(true);
+        } else if (num > 10)
+            console.log(false);
+        }
+        checkElem(15) // true
+        checkElem(5) // false
+
+      //------------- задача №2------------
+
+      let array = [1, 2, 3]
+      let result = changeElem(array, 2)
+      function changeElem(array, n){
+         return array.map(elem => elem * n)
+      }
+      console.log(result) // [2, 4, 6]
+      console.log(array) // [1, 2, 3]
+
+      // ---------Задача №3--------
+
+      function sumElems(array) {
+        let sum = 0;
+        for (let i = 0; i < array.length; i++) {
+          sum += array[i];
+        }
+        return sum;
+      }
+      let array = [1, 2, 3, 4];
+      console.log(sumElems(array));
+
+      // ----------Задача №4--------
+
+      function reverceIndex(array){
+        let array1 = [];
+        for(let i = array.length - 1; i >= 0; i--){
+            array1.push(array[i]);
+        }
+        console.log(array1);
+        
+      }
+      let array = [1, 2, 3]
+     reverceIndex(array);
+     
+
+
+
+    </script>
+  </body>
+</html>

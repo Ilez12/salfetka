@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+        // 1 способ создания объекта 
+        let user5 = new Object()
+
+
+        // объекты JS
+        let user = {
+            name: "Maga",
+            age: 20,
+            "city magas" : "MaGas"
+        }
+        console.log(user["city magas"]);
+        
+
+        let car = {
+            marka: "BMW",
+            model: "M5"
+        }
+
+        console.log(car);
+
+        car.model = "M8" // перезаписали ключ model
+        console.log(car);
+
+        car.year = 2018
+
+        console.log(car);
+        
+        
+        
+            // Оператор in
+
+            let user2 = {
+                name: "Alex",
+                "city name" : "Magas",
+                age: 25
+            }
+
+            console.log("name" in user2);
+
+
+
+            // удаление ключа объекта delete
+            delete user2.age
+            delete user2["city name"]
+            console.log(user2);
+
+
+
+            let ab = 1
+            let ab2 = 1
+            console.log(ab == ab2);
+            
+
+
+
+            let  a = {
+                name: "Maga"
+            }
+            
+
+            let  b = {
+                name: "Maga"
+            }
+              console.log(a == b); // false  потому что объекты ссылочные ( разные ссылки)
+              
+            
+
+
+              function userInfo(newName, newFirstName , newAge){
+                let user = {
+                    name: newName,
+                    firstNamE: newFirstName,
+                    age: newAge
+                }
+                return user
+                
+              }
+             
+      
+    </script>
+</body>
+</html>
